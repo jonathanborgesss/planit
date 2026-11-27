@@ -1,0 +1,75 @@
+:root {
+  color-scheme: light;
+  --color-bg: #ffffff;
+  --color-canvas: #242424;
+  --color-frame: #555555;
+  --color-frame-border: #6a6a6a;
+  --color-input: #f8f8f8;
+  --color-hover: #f5f5f5;
+  --color-loader-text: #f5f5f5;
+  --color-loader-muted: #b0b0b0;
+  --color-loader-track: #494949;
+  --color-accent: #171717;
+  --color-accent-hover: #333333;
+  --color-accent-ink: #ffffff;
+  --color-text: #171717;
+  --color-muted: #686868;
+  --color-secondary-text: #404040;
+  --color-subtle: #737373;
+  --color-border: #dedede;
+  --color-error: #a12626;
+  --font-body: "Segoe UI", -apple-system, BlinkMacSystemFont, Arial, sans-serif;
+  --dashboard-font-caption: 14px;
+  --dashboard-font-body: 16px;
+  --dashboard-font-label: 18px;
+  --dashboard-font-title: 32px;
+  --radius-input: 9px;
+  --radius-button: 9px;
+  --radius-card: 22px;
+  --shadow-card: 0 2px 8px #20253006;
+  --page-transition-duration: 240ms;
+  --transition: 140ms ease;
+  --brand-symbol-size: 36px;
+  --bs-body-font-family: var(--font-body);
+  --bs-body-bg: var(--color-bg);
+  --bs-body-color: var(--color-text);
+  --bs-primary: var(--color-accent);
+  --bs-border-color: var(--color-border);
+}
+
+/*--------------------------------------------------------------
+# Tema escuro
+--------------------------------------------------------------*/
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --color-bg: #242424;
+  --color-input: #2d2d2d;
+  --color-hover: #363636;
+  --color-accent: #eeeeee;
+  --color-accent-hover: #ffffff;
+  --color-accent-ink: #171717;
+  --color-text: #eeeeee;
+  --color-muted: #b6b6b6;
+  --color-secondary-text: #d0d0d0;
+  --color-subtle: #b6b6b6;
+  --color-border: #454545;
+  --color-error: #ffb5ae;
+}
+
+/*--------------------------------------------------------------
+# Identidade PlanIT — tamanho compartilhado entre as telas
+--------------------------------------------------------------*/
+.brand-symbol,
+.preloader-brand img {
+  display: block;
+  flex: 0 0 var(--brand-symbol-size);
+  width: var(--brand-symbol-size);
+  height: var(--brand-symbol-size);
+  object-fit: contain;
+  border-radius: 0;
+}
+
+:root[data-theme="dark"] .brand-symbol,
+.preloader-brand img {
+  filter: url("../images/planit-filters.svg#light-ink");
+}
