@@ -1,0 +1,214 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="c033bae1-2e21-495b-856b-671e8d9183b4" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/compiler.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/joaoribeiro/soldmecapplication/application/service/AuditoriaService.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/joaoribeiro/soldmecapplication/application/service/AuditoriaService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/joaoribeiro/soldmecapplication/application/service/CompromissoService.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/joaoribeiro/soldmecapplication/application/service/CompromissoService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/joaoribeiro/soldmecapplication/infrastructure/util/NFeValidator.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/joaoribeiro/soldmecapplication/infrastructure/util/NFeValidator.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/joaoribeiro/soldmecapplication/web/dto/cronograma/CompromissoDTO.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/joaoribeiro/soldmecapplication/web/dto/cronograma/CompromissoDTO.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/joaoribeiro/soldmecapplication/web/dto/estoque/CadastroRemessaDTO.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/joaoribeiro/soldmecapplication/web/dto/estoque/CadastroRemessaDTO.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/resources/db/migration/V10__complete_business_modules.sql" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/resources/db/migration/V1__create_schema_person.sql" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/resources/db/migration/V2__create_table_person.sql" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/resources/db/migration/V3__create_function_set_timestamp.sql" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/resources/db/migration/V4__create_trigger_trg_person_set_timestamp.sql" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/resources/db/migration/V5__create_schema_user.sql" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/resources/db/migration/V6__create_table_account_user.sql" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/resources/db/migration/V7__create_trigger_trg_account_user_set_timestamp.sql" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/resources/db/migration/V8__setup_planit_core_and_audit.sql" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/resources/db/migration/V9__normalization_and_procedures.sql" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/controller/compartilhado/painel-controller.js" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/controller/compartilhado/painel-controller.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/controller/relatorios/relatorios-controller.js" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/controller/relatorios/relatorios-controller.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/model/cronograma/cronograma-model.js" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/model/cronograma/cronograma-model.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/utility/iniciar-painel.js" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/utility/iniciar-painel.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/view/funcionarios/funcionarios-dialogs.js" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/view/funcionarios/funcionarios-dialogs.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/view/materiais/materiais-dialogs.js" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/view/materiais/materiais-dialogs.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/view/materiais/materiais-view.js" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/view/materiais/materiais-view.js" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;JoaoRibeiro-V&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/jonathanborgesss/soldmec.git&quot;,
+    &quot;accountId&quot;: &quot;36090167-8c71-4aea-8353-ad86d3179873&quot;
+  }
+}</component>
+  <component name="MavenImportPreferences">
+    <option name="generalSettings">
+      <MavenGeneralSettings>
+        <option name="mavenHomeTypeForPersistence" value="WRAPPER" />
+      </MavenGeneralSettings>
+    </option>
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.000000339520024" />
+      <entry key="MS500" value="1.0508361998832578" />
+      <entry key="S2" value="1.474927279563774" />
+      <entry key="S5" value="1.7666259805618982" />
+      <entry key="S10" value="2.0173662366050977" />
+      <entry key="S30" value="2.491601635122464" />
+      <entry key="S60" value="2.854545157927025" />
+      <entry key="M2" value="4.105015583717915" />
+      <entry key="M5" value="8.66406321658786" />
+      <entry key="M10" value="22.0851144865055" />
+      <entry key="M15" value="38.89019210304933" />
+      <entry key="M30" value="82.82240541532688" />
+      <entry key="H1" value="137.24188251971617" />
+      <entry key="H2" value="186.5255814812145" />
+      <entry key="H4" value="221.28978714683916" />
+      <entry key="D1" value="257.7198394935661" />
+      <entry key="W1" value="264.79471938818443" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="6.501320446860495E-261" />
+      <entry key="S5" value="8.418683864655947E-105" />
+      <entry key="S10" value="9.364391247251272E-53" />
+      <entry key="S30" value="8.878807319009468E-18" />
+      <entry key="S60" value="8.254636620660456E-9" />
+      <entry key="M2" value="2.8930295339757927E-4" />
+      <entry key="M5" value="0.16510073759943542" />
+      <entry key="M10" value="1.3968554989853095" />
+      <entry key="M15" value="2.8553702693328016" />
+      <entry key="M30" value="5.8476130162943365" />
+      <entry key="H1" value="8.37459393964341" />
+      <entry key="H2" value="10.024039291867693" />
+      <entry key="H4" value="10.967420091707115" />
+      <entry key="D1" value="11.821358791137593" />
+      <entry key="W1" value="11.974314777330672" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="3.160360929343888E-5" />
+      <entry key="MS500" value="0.15090287743176556" />
+      <entry key="S2" value="0.9934663373040798" />
+      <entry key="S5" value="1.5253276300068912" />
+      <entry key="S10" value="1.8778110811175315" />
+      <entry key="S30" value="2.433291204498081" />
+      <entry key="S60" value="2.8206831822775165" />
+      <entry key="M2" value="4.0796034960804946" />
+      <entry key="M5" value="8.807296339430733" />
+      <entry key="M10" value="23.460831497844122" />
+      <entry key="M15" value="41.72489227060638" />
+      <entry key="M30" value="88.65300184267744" />
+      <entry key="H1" value="145.60499669739283" />
+      <entry key="H2" value="196.54284665482504" />
+      <entry key="H4" value="232.25350945163476" />
+      <entry key="D1" value="269.54053326851385" />
+      <entry key="W1" value="276.768937887803" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 7,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3M0LrJkdBD2OfLztDDvv8Muos8E" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "HTTP Request.All in generated-requests.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RequestMappingsPanelOrder0": "0",
+    "RequestMappingsPanelOrder1": "1",
+    "RequestMappingsPanelWidth0": "75",
+    "RequestMappingsPanelWidth1": "75",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "Spring Boot.SoldMecApplication.executor": "Run",
+    "git-widget-placeholder": "main",
+    "ignore.virus.scanning.warn.message": "true",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/Users/JoaoGabriel/Git/soldmec",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "project.structure.last.edited": "Project",
+    "project.structure.proportion": "0.15",
+    "project.structure.side.proportion": "0.2",
+    "settings.editor.selected.configurable": "preferences.lookFeel"
+  }
+}]]></component>
+  <component name="RunManager" selected="Spring Boot.SoldMecApplication">
+    <configuration name="All in generated-requests" type="HttpClient.HttpRequestRunConfigurationType" factoryName="HTTP Request" temporary="true" path="$APPLICATION_CONFIG_DIR$/scratches/generated-requests.http">
+      <method v="2" />
+    </configuration>
+    <configuration default="true" type="JetRunConfigurationType">
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration default="true" type="KotlinStandaloneScriptRunConfigurationType">
+      <option name="filePath" />
+      <method v="2" />
+    </configuration>
+    <configuration name="SoldMecApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <option name="ALTERNATIVE_JRE_PATH" value="ms-21" />
+      <option name="ALTERNATIVE_JRE_PATH_ENABLED" value="true" />
+      <option name="FRAME_DEACTIVATION_UPDATE_POLICY" value="UpdateClassesAndResources" />
+      <module name="soldmec" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.joaoribeiro.soldmecapplication.SoldMecApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="HTTP Request.All in generated-requests" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-ac68fc9d2b05-intellij.indexing.shared.core-IU-263.7307.200" />
+        <option value="bundled-js-predefined-d6986cc7102b-56aff7b04f6f-JavaScript-IU-263.7307.200" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="c033bae1-2e21-495b-856b-671e8d9183b4" name="Changes" comment="" />
+      <created>1794482736215</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1794482736215</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>

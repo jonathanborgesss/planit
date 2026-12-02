@@ -1,0 +1,26 @@
+// Estrutura e interações compartilhadas pelas telas do painel.
+import "./api.js";
+import "./tema.js";
+import "./transicoes.js";
+import "./workspace-dependencies.js";
+import "./formularios.js";
+import "./icones.js";
+import "../view/compartilhado/painel-view.js";
+import "../view/compartilhado/dialogs-base.js";
+import "../view/tarefas/tarefas-dialogs.js";
+import "../view/solicitacoes/solicitacoes-dialogs.js";
+import "../view/funcionarios/funcionarios-dialogs.js";
+import "../view/perfil/perfil-dialogs.js";
+import "../view/materiais/materiais-dialogs.js";
+import "../view/cronograma/cronograma-dialogs.js";
+import "../view/dispositivos/dispositivos-dialogs.js";
+import "../view/notificacoes/notificacoes-dialogs.js";
+import "../view/compartilhado/compartilhado-dialogs.js";
+import "../controller/compartilhado/painel-controller.js";
+import "../controller/tarefas/tarefas-controller.js";
+import "../controller/solicitacoes/solicitacoes-controller.js";
+import "../controller/cronograma/cronograma-controller.js";
+import "../controller/perfil/perfil-controller.js";
+import "../controller/compartilhado/compartilhado-controller.js";
+import "../controller/relatorios/relatorios-controller.js";
+import "./iniciar-painel.js";
