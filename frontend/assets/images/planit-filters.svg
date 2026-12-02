@@ -1,6 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg">
-  <!-- Clareia o preto e mantém o salmão da marca sobre fundos escuros. -->
-  <filter id="light-ink" color-interpolation-filters="sRGB">
-    <feColorMatrix type="matrix" values="0 0 0 0 1  0 -0.604 0 0 1  0 0 -1.04 0 1  0 0 0 1 0"/>
-  </filter>
-</svg>
