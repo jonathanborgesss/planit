@@ -98,35 +98,47 @@ permissionsModel.setActor('manager');
 permissionsModel.setEmployeePermission(ana.id, 'tasks', true);
 assert.equal(permissionsModel.canUse('employee', 'taskStatus'), true);
 assert.ok(permissionsModel.tasks({ role: 'employee' }).every((task) => task.employeeId === ana.id));
+permissionsModel.setEmployeePermission(ana.id, 'requests', false);
+assert.equal(permissionsModel.canUse('employee', 'requestCreate'), false);
+assert.equal(permissionsModel.canUse('employee', 'requestReceive'), false);
+permissionsModel.setEmployeePermission(ana.id, 'requests', true);
+permissionsModel.setEmployeePermission(ana.id, 'materials', false);
+assert.equal(permissionsModel.canUse('employee', 'materialConsume'), false);
+permissionsModel.setEmployeePermission(ana.id, 'materials', true);
+permissionsModel.minhasPermissoes = { 'tarefas.verProprias': false, 'tarefas.alterarEstadoProprias': true };
+assert.equal(permissionsModel.canUse('employee', 'taskStatus'), false);
+assert.equal(permissionsModel.canUse('employee', 'taskExport'), false);
+assert.equal(permissionsModel.canUse('employee', 'requestCreate'), false);
+delete permissionsModel.minhasPermissoes;
 console.log('OK: permissões individuais, persistência, auditoria, dependências, autorização e reversão se o salvamento falhar.');
 
-const calendar = new DashboardModel();
-const event = calendar.saveEvent({title:'Reunião', date:'2026-11-23', time:'17:59', participantIds:[ana.id, rafael.id]});
-assert.deepEqual(Array.from(new DashboardModel().data.events.at(-1).participantIds), [ana.id, rafael.id]);
-calendar.saveEvent({...event, participantIds:[rafael.id]}, event.id);
-assert.deepEqual(Array.from(new DashboardModel().data.events.at(-1).participantIds), [rafael.id]);
-const {split, format} = context.window.PlanIT.materialLocation;
-assert.equal(format(split('Prateleira A-01')), 'Prateleira A — 01');
-assert.equal(format(split('Armário B — 00-2')), 'Armário B — 00-2');
-calendar.authenticatedEmployeeEmail = ana.email;
-calendar.setActor('employee');
-calendar.task('T2').status = 'pending';
-calendar.task('T2').materialIds = ['MAT-003'];
-assert.throws(() => calendar.createRequest('T1', [{materialId:'MAT-003', quantity:1}], ''), /não tem permissão/);
-const requestCount = calendar.data.requests.length;
-store.write = () => { throw new Error('Sem espaço'); };
-try {
-  assert.throws(() => calendar.createRequest('T2', [{materialId:'MAT-003', quantity:1}], ''), /não permitiu salvar/);
-  assert.equal(calendar.data.requests.length, requestCount);
-} finally {
-  store.write = write;
-}
-assert.equal(calendar.createRequest('T2', [{materialId:'MAT-003', quantity:2}], '').employeeId, ana.id);
-console.log('OK: participantes e edição de compromissos, localização com zeros e solicitações restritas ao funcionário.');
-
-vm.runInContext(fs.readFileSync(path.join(__dirname,'../frontend/model/auth/auth-model.js'),'utf8'),context);
 (async()=>{
   await deniedStatus;
+  const calendar = new DashboardModel();
+  const event = await calendar.saveEvent({title:'Reunião', date:'2026-11-23', time:'17:59', participantIds:[ana.id, rafael.id]});
+  assert.deepEqual(Array.from(new DashboardModel().data.events.at(-1).participantIds), [ana.id, rafael.id]);
+  await calendar.saveEvent({...event, participantIds:[rafael.id]}, event.id);
+  assert.deepEqual(Array.from(new DashboardModel().data.events.at(-1).participantIds), [rafael.id]);
+  const {split, format} = context.window.PlanIT.materialLocation;
+  assert.equal(format(split('Prateleira A-01')), 'Prateleira A — 01');
+  assert.equal(format(split('Armário B — 00-2')), 'Armário B — 00-2');
+  calendar.authenticatedEmployeeEmail = ana.email;
+  calendar.setActor('employee');
+  calendar.task('T2').status = 'pending';
+  calendar.task('T2').materialIds = ['MAT-003'];
+  assert.throws(() => calendar.createRequest('T1', [{materialId:'MAT-003', quantity:1}], ''), /não tem permissão/);
+  const requestCount = calendar.data.requests.length;
+  store.write = () => { throw new Error('Sem espaço'); };
+  try {
+    assert.throws(() => calendar.createRequest('T2', [{materialId:'MAT-003', quantity:1}], ''), /não permitiu salvar/);
+    assert.equal(calendar.data.requests.length, requestCount);
+  } finally {
+    store.write = write;
+  }
+  assert.equal(calendar.createRequest('T2', [{materialId:'MAT-003', quantity:2}], '').employeeId, ana.id);
+  console.log('OK: participantes e edição de compromissos, localização com zeros e solicitações restritas ao funcionário.');
+
+  vm.runInContext(fs.readFileSync(path.join(__dirname,'../frontend/model/auth/auth-model.js'),'utf8'),context);
   const editedMaterial = model.material('MAT-003');
   const changes = { name: editedMaterial.name, unit: 'kg', stock: 15, minimum: 3, location: 'Prateleira A - 01' };
   context.window.PlanIT.API = {

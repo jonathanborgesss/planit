@@ -1,78 +1,22 @@
-# SoldMec Backend API
+# PlanIT backend
 
-API Backend para a aplicação **SoldMec**, desenvolvida por **João Gabriel Ribeiro**, utilizando Java 21 com Spring Boot 3 e arquitetura modular MVC.
+The Java API was originally developed by João Gabriel Ribeiro as the SoldMec backend. It uses Java 21, Spring Boot 3.5.0, Spring Security/JWT, Spring Data JPA, Microsoft SQL Server and jSerialComm.
 
----
+- [Project overview](../README.md)
+- [Installation and environment variables](../docs/INSTALLATION.md)
+- [Architecture](../docs/ARCHITECTURE.md)
+- [REST API](../docs/API.md)
+- [USB serial protocol](../docs/IOT.md)
 
-## 🚀 Tecnologias
-
-- Java 21
-- Spring Boot 3.5.0
-- Spring Security + JWT
-- Spring Data JPA
-- Microsoft SQL Server
-- Flyway
-- MapStruct
-- OpenFeign
-- Swagger (springdoc-openapi)
-- Docker + Docker Compose
-- Arquitetura MVC
-
----
-
-## 📁 Estrutura Base
+From this directory, after configuring an isolated SQL Server database and JWT signing secret:
 
 ```bash
-src/
- └── main/
-     ├── java/com/joaoribeiro/soldmecapplication/
-     └── resources/
-         ├── application.yml
-         ├── db/migration/
-         └── templates/
+./mvnw spring-boot:run
+./mvnw test
 ```
 
----
+On Windows use `.\mvnw.cmd`. Database initialization scripts are not tracked and Flyway is disabled. Current Docker Compose targets PostgreSQL and is not a working SQL Server setup.
 
-## ⚙️ Como Executar o Projeto
+Once the server runs, Swagger UI is at <http://localhost:8080/api/v1/swagger-ui/index.html>.
 
-### Pré-requisitos
-- JDK 21 instalado e configurado no `JAVA_HOME`
-- Microsoft SQL Server em execução com o banco de dados `soldmec` criado
-
-### Execução Local com Maven Wrapper
-No terminal (PowerShell):
-
-```powershell
-$env:JAVA_HOME = "$env:USERPROFILE\.jdks\ms-21.0.7"
-$env:DB_HOST = "localhost"
-$env:DB_PORT = "1433"
-$env:DB_NAME = "soldmec"
-$env:DB_USER = "sa"
-$env:DB_PASSWORD = "seuPasswordAqui"
-
-.\mvnw.cmd spring-boot:run
-```
-
----
-
-## 📄 Documentação Swagger (OpenAPI)
-Após subir a aplicação, acesse a documentação interativa em:
-
-```
-http://localhost:8080/api/v1/swagger-ui/index.html
-```
-
----
-
-## 🧪 Testes
-Execute os testes automatizados com:
-
-```powershell
-.\mvnw.cmd test
-```
-
----
-
-## 📜 Licença
-Este projeto está sob a licença MIT.
+The project license is defined in the [root LICENSE](../LICENSE).

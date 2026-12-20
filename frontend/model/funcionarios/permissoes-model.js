@@ -67,7 +67,10 @@
       if (role !== "employee") return false;
       const employee = this.previewEmployee();
       if (!employee?.active) return false;
-      return this.employeePermission(employee, key);
+      const permission = employeePermissions[key];
+      if (!Object.hasOwn(employeePermissions, key) || !this.employeePermission(employee, key)) return false;
+      // A granted action never overrides a denied prerequisite area.
+      return (permission.requires || []).every((required) => this.canUse(role, required));
     },
     setEmployeePermission(id, key, enabled) {
       if (this.actor?.role !== "manager") throw new Error("Somente o gestor pode alterar permissões.");
